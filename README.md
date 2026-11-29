@@ -2,7 +2,7 @@
 A feature-rich and customizable media player based on MPV that aims to give more features and UI for MPV player.
 
 
-======================================================================================
+=========================================================================
 
 Pictures:
 How the media player looks+playlist
@@ -17,7 +17,7 @@ Subtitle menu
 Audio menu
 <img width="1066" height="801" alt="mpvnet_OQCZZ1YNKO" src="https://github.com/user-attachments/assets/4e5b67aa-b700-45b0-80b9-529e324772bd" />
 
-======================================================================================
+=========================================================================
 
 Python based addon programs:
 
