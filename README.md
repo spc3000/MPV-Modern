@@ -95,6 +95,7 @@ A customizable on-screen control interface for **mpv** and **mpv.net**, accompan
     - [Configure a Shortcut](#input-editor-configure-a-shortcut)
   - [Usage](#input-editor-usage)
 - [5. Shared Configuration Notes](#5-shared-configuration-notes)
+- [6. Pictures/images](#ictures/images)
 
 ---
 
@@ -774,7 +775,7 @@ For direct or diagnostic launch, run `main.py` with Python. On Windows, you can 
 
 
 
-## Pictures/images:
+## 6. Pictures/images
 How the media player looks+playlist
 <img width="2213" height="1245" alt="mpvnet_IedDMrcZg5" src="https://github.com/user-attachments/assets/8e4d7e0f-9af3-4af8-9d56-f2eabe3ba74b" />
 
