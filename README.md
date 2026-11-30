@@ -6,6 +6,20 @@ The Input Editor, Subtitle Downloader, and Watch History and Bookmarks require P
 
 Then simply extract all files (Modern UI, Input Editor, Subtitle Downloader, and Watch History and Bookmarks) within either portable_config, if you are on Windows then %APPDATA%\mpv\, if you are are on Mac or Linux then `~/.config/mpv.
 
+In mpv.conf add (Its called IPC Server) :
+
+input-ipc-server=\\.\pipe\mpvsocket
+
+
+in input.conf add:
+
+Ctrl+i script-message open-input-editor #Open Input Editor
+
+Ctrl+z script-binding open-subtitle-downloader # Open Subtitles Downloader
+
+h script-binding watch_history/toggle-watch-history # Open Watch History
+
+b script-binding watch_history/add-bookmark # Bookmark Current Video Position
 
 # mpv Modern UI and Companion Tools
 
