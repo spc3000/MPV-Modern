@@ -1,5 +1,5 @@
 # MPV-Modern
-A feature-rich and customizable media player based on MPV that aims to give more features and UI for MPV player.
+A feature-rich and customizable media player based on MPV that aims to give more features and UI for MPV player. Downloads are in the Releases section: https://github.com/spc3000/MPV-Modern/releases/tag/v1.0.0
 
 Installation short version:
 The Input Editor, Subtitle Downloader, and Watch History and Bookmarks require Python to work. You can download either this version of python or the latest version: https://www.python.org/ftp/python/3.1.2/python-3.1.2.amd64.msi
