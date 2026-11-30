@@ -95,7 +95,7 @@ A customizable on-screen control interface for **mpv** and **mpv.net**, accompan
     - [Configure a Shortcut](#input-editor-configure-a-shortcut)
   - [Usage](#input-editor-usage)
 - [5. Shared Configuration Notes](#5-shared-configuration-notes)
-- [6. Pictures/images](#ictures/images)
+- [6. Pictures/images](#6-Pictures/Images)
 
 ---
 
