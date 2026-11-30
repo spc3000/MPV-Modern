@@ -1,17 +1,15 @@
 # MPV-Modern
 A feature-rich and customizable media player based on MPV that aims to give more features and UI for MPV player.
 
-=========================================================================
-
-**mpv Input Editor —  Manual**
+## **mpv Input Editor —  Manual**
 
 Program Overview, Default Controls Editing, Persistence Rules, Usage & Setup
 
-1. Program Description
+# 1. Description
 The mpv Input Editor is a PyQt6 desktop keybinding manager for mpv media player. It displays both your existing input.conf entries and mpv's built-in default controls in a table, letting you edit descriptions, commands, parameters, and shortcuts—or delete default bindings—with non-destructive persistence.
 
 
-2. Core Functions & Capabilities
+# 2. Core Functions & Capabilities
 Feature	Description
 Built-In Defaults Editing & Deletion	Edit any default control's Name/Description, Command, Dynamic Parameters, or Input Shortcut, or delete default rows so they stay removed/ignored without blank lines in input.conf.
 Interactive Learn Input	Double-click any shortcut cell to capture key combinations (Ctrl/Alt/Shift/Meta), mouse buttons, and scroll wheel actions in mpv syntax.
@@ -25,7 +23,7 @@ Context-Aware Parameters	Uses a numeric spinbox for 'seek' seconds and a text in
 Recursion-Safe Auto-Save & PID Sync	Saves changes automatically without recursion loops while preserving #menu: tags, and closes automatically when launched from mpv via --mpv-pid.
 
 
-3. System Behavior & Persistence Rules
+# 3. System Behavior & Persistence Rules
 •	Automatic File Discovery: Searches for input.conf in order: (1) two directories above the script folder, (2) the script folder itself, (3) ~/.config/mpv/input.conf, and (4) %APPDATA%/mpv/input.conf, creating the file on first save if needed.
 •	Editing Built-In Defaults: In General Mode, built-in mpv defaults appear alongside your input.conf bindings. Changing a default control's description, command, parameters, or shortcut promotes that binding into input.conf so your changes persist across launches.
 •	Deleting Controls & Avoiding Blank Lines: Deleting a row removes its line from the saved file without leaving empty lines. When you delete a built-in default key in General Mode, the editor writes '<KEY> ignore # [Deleted Default]' so mpv keeps the key disabled on relaunch and hides the marker row from the editor.
@@ -34,7 +32,7 @@ Recursion-Safe Auto-Save & PID Sync	Saves changes automatically without recursio
 •	Reloading in mpv: Auto-save writes immediately to disk, but an already-open mpv window only loads input.conf on startup—relaunch mpv (or open a new instance) to test updated or deleted bindings.
 
 
-4. Installation & Setup Instructions
+# 4. Installation & Setup Instructions
 
 4.1 Prerequisites
 •	mpv Media Player: Windows, macOS, or Linux build using portable_config or a standard mpv configuration directory.
@@ -55,7 +53,7 @@ Linux (Flatpak)	~/.var/app/io.mpv.Mpv/config/mpv/scripts/input editor/	~/.var/ap
 •	Direct / Diagnostic Launch: Run main.py with Python or run launch_editor.bat on Windows for troubleshooting.
 
 
-5. Step-by-Step Usage Instructions
+# 5. Step-by-Step Usage Instructions
 •	1. Editing Built-In Default Controls: Select any default row and edit its Name/Description (Column 0), Command (Column 2), Dynamic Parameters (Column 3), or Input Shortcut (Column 1). Changes auto-save and persist across editor and mpv restarts.
 •	2. Binding or Clearing a Shortcut: Double-click Column 1 to open Learn Input, press a key/mouse/wheel input and click 'Confirm', or click 'Clear' then 'Confirm' to set it to 'None'.
 •	3. Viewing Command Docs: Click '?' in Column 4 to view built-in command documentation.
@@ -64,9 +62,7 @@ Linux (Flatpak)	~/.var/app/io.mpv.Mpv/config/mpv/scripts/input editor/	~/.var/ap
 •	6. Adding, Pasting, or Deleting Rows: Use '+ Add Shortcut' to add a row, '📋 Paste New Shortcut' to paste lines from the clipboard, or select rows and click '- Delete Selected' (or press Delete) to remove them without blank lines.
 •	7. Using Custom Profiles & Settings: Switch Mode to 'Custom Input Profiles' and click 'New Profile' for separate .conf files, or click 'Settings ⚙' to toggle logging and Learn Input.
 
-=========================================================================
-
-Pictures:
+## Pictures/images:
 How the media player looks+playlist
 <img width="2213" height="1245" alt="mpvnet_IedDMrcZg5" src="https://github.com/user-attachments/assets/8e4d7e0f-9af3-4af8-9d56-f2eabe3ba74b" />
 
